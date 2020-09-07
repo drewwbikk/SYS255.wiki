@@ -1,2 +1,6 @@
-[[HOME]]
+# Links
+[[Home]]
+
 [[Lab 1]]
+
+***
