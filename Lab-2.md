@@ -2,6 +2,8 @@
 
 This lab configures a Windows Server 2019 virtual machine that provides domain name and active directory services for the 10.0.5.0/24 network.
 
+***
+
 # Active Directory
 
 **Active Directory (AD)** is a directory service provided by Microsoft for networks using a Windows domain. A server running Active Directory Domain Service (AD DS) is called a **domain controller**. It authenticates and authorizes all users and computers in the domain--assigning and enforcing security policies for all computers in the domain. 
@@ -12,7 +14,7 @@ Setting up Active Directory can be a huge asset in enterprise networks. For exam
 
 # DNS
 
-**Domain Name Service (DNS)** is a service.
+**Domain Name Service (DNS)** is a hierarchical and decentralized naming system for computers, services, and other resources connected to a network. At a basic level, it translates domain names (like www.google.com) into its associated numerical host address, or IP address. 
 
 ***
 
