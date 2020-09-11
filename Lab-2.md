@@ -14,7 +14,7 @@ Setting up Active Directory can be a huge asset in enterprise networks. For exam
 
 # DNS
 
-**Domain Name Service (DNS)** is a hierarchical and decentralized naming system for computers, services, and other resources connected to a network. At a basic level, it translates domain names (like www.google.com) into its associated numerical host address, or IP address. 
+**Domain Name Service (DNS)** is a hierarchical and decentralized naming system for computers, services, and other resources connected to a network. At a basic level, it translates domain names (like www.google.com) into its associated numerical host address, or IP address. There are three main levels of hierarchy when using DNS on the Internet: Root nameservers, Top-Level Domain (TLD) nameservers, and Authoritative nameservers. The first stop in the query is to a DNS Resolver, or Recursive Resolver. It acts as a middleman between the client and a DNS nameserver. If a DNS Resolver does not have the queried DNS data from the client cached, it will send a request to a root nameserver. The root nameserver will respond with the TLD nameserver to send a request to. Then, the TLD nameserver will respond with what authoritative name server to query. The authoritative name server will then respond with the IP address associated with the domain name queried. 
 
 ***
 
