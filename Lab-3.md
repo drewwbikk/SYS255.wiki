@@ -2,8 +2,6 @@
 
 The goal of this lab is to configure a centOS Linux workstation and integrate it into a network that contains both Linux and Windows.
 
-***
-
 ## Basic Configuration of centOS
 
 There are many preliminary things that should be done in terms of basic configuration of a centOS box in a network.
@@ -32,15 +30,11 @@ Once the user setup is complete, log out of the root user by typing `exit` and l
 
 **Make sure to add DNS entries in your AD (Active Directory) for your new computer to ensure other devices connected to the network can reach it by hostname.** Don't forget to also add a PTR record.
 
-***
-
 ## Remote Access to your new Server
 
 It is common for System Administrators to manage Linux servers remotely via SSH. Windows 10 now has an SSH client built in, so it is simple to get going with this.
 
 The command for this is `ssh <username>@<hostname>`. It will ask you to provide the password for that machine, and then you can manage your Linux server remotely.
-
-***
 
 ## Bash History
 
