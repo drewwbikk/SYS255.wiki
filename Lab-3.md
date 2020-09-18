@@ -53,3 +53,5 @@ Therefore, it is important to know how to delete the bash history. Whether you w
 The bash history lives in the root directory, and is named `.bash_history`. To delete the contents of the .bash_history file, use the following command:
 
 `cat /dev/null > ~/.bash_history` This command will delete the contents of the .bash_history file while keeping the file in place. In other words, **this does not delete the file, only the contents.**
+
+Breaking this command down: cat is the concatenate command. It can create and combine files in Linux, and is very common. /dev/null is a file that reads `null`. This command is then sending the output `null` to .bash_history, effectively emptying the contents of the file, or in other terms, clearing the history. 
