@@ -47,4 +47,9 @@ The command for this is `ssh <username>@<hostname>`. It will ask you to provide 
 One of the features of Linux is that it logs the command history, or bash history, of the machine. There are both benefits and drawbacks to this. For example, bash history can be useful in monitoring usage of the server, and ensuring that users accessing the machine are doing only what they are required to do. However, it poses a security threat. In the bash history, sensitive information such as usernames and passwords are stored in plain text. If an attacker was trying to compromise your network, they could theoretically obtain privileged credentials through the bash history file.
 
 Therefore, it is important to know how to delete the bash history. Whether you want to delete a specific line, or the contents of the entire file, first, you will want to view the history. To do this, use the `history` command. This can be coupled with the `head` or `tail` command to view the beginning or end of the history. For example, if you wanted to view the last ten entries of the bash history, this is the command you would use:
-`history | tail -n 10` In this example, a **pipe** is used. A pipe passes the output of the first command as input of the next. In this example, it is taking the output of the `history` command, and passing it to the `tail` command to only show the 10 most recent entires.
+
+`history | tail -n 10` In this example, a **pipe** is used. A pipe passes the output of the first command as input of the next. In this example, it is taking the output of the `history` command, and passing it to the `tail` command to only show the 10 most recent entries.
+
+The bash history lives in the root directory, and is named `.bash_history`. To delete the contents of the .bash_history file, use the following command:
+
+`cat /dev/null > ~/.bash_history` This command will delete the contents of the .bash_history file while keeping the file in place. In other words, **this does not delete the file, only the contents.**
