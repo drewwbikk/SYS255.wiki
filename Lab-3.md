@@ -19,3 +19,7 @@ An important step in the setup of a Linux machine is to create a user that is an
 `adduser <username>` This  will create the user. It will prompt for you to set the password.
 
 `moduser -aG wheel <username>` The moduser command is what will allow you to modify any part of a user. The flag -aG is what is telling the system to add this user to a group. wheel is the name of the Administrator group on centOS. There are other groups as well that you can add users to.
+
+Once the user setup is complete, log out of the root user by typing `exit` and log into your newly created user.
+
+**When you need root privileges**, there are two ways of achieving that. The first option is to prepend `sudo` to any command. It will ask for the sudo password, and that command will be executed with root privileges. The next option is good if you are going to need to run many commands with root privileges. Typing the command `sudo i` will enter you into root mode. You can verify this by the command `whoami`, which should produce output of root. To exit this mode, use the command `exit`.
