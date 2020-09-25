@@ -8,7 +8,7 @@ DHCP uses **UDP** Ports 67 for the server and 68 for the client. DHCP uses UDP b
 
 ### DCHP and Leases
 
-DHCP assigns IP addresses to devices through **leases**. DHCP leases are just like leasing an apartment or car, the lessor (DHCP server) provides a lease of an IP address to the lessee (client). The lease of this IP address is only valid for a certain amount of time set by the DHCP server, but can be **renewed** if use of the IP address is needed for longer. However, the DHCP server or client can **release** the IP address and cancel the remaining time of the lease. This puts that IP address back into the **pool** of IP addresses the DHCP server can assign to a client when requested. 
+DHCP assigns IP addresses to devices through **leases**. DHCP leases are just like leasing an apartment or car, the lessor (DHCP server) provides a lease of an IP address to the lessee (client). The lease of this IP address is only valid for a certain amount of time set by the DHCP server, but can be **renewed** if use of the IP address is needed for longer. However, the DHCP server or client can **release** the IP address and cancel the remaining time of the lease. This puts that IP address back into the **pool** of IP addresses the DHCP server can assign to a client when requested. If a client or DHCP server releases an IP address, the lease process must be started over again by the client for it to obtain a new IP address.
 
 ## How DHCP Clients and Servers Interact
 
