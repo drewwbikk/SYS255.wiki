@@ -14,7 +14,7 @@ DHCP assigns IP addresses to devices through **leases**. DHCP leases are just li
 
 ### Typical Interactions
 
-There are many different types of packets used by DHCP. Foremost, a **DHCPDiscover** message is sent by the client. A client will broadcast this packet to the network to search for a DHCP server. Then, the DHCP server on the network will respond with a **DHCPOffer** message, which offers the client an IPv4 address **lease**. The client will accept the offer by broadcasting a **DHCPRequest** message. Once the DHCP server receives this, it will send the client a DHCPAcknowledgment message accepting the request.
+There are many different types of packets used by DHCP. Foremost, a **DHCPDiscover** message is sent by the client. A client will broadcast this packet to the network to search for a DHCP server. Then, the DHCP server on the network will respond with a **DHCPOffer** message, which offers the client an IPv4 address **lease**. The client will accept the offer by broadcasting a **DHCPRequest** message. Once the DHCP server receives this, it will send the client a **DHCPAcknowledgment** message accepting the request.
 
 There are a few other types of DHCP packets that are not included in the common exchange between a client and DHCP server. The first of these packets is a **DHCPRelease** message. This is where the client sends a message to the server to release or cancel the lease for its IPv4 address. Once this is done, the client will no longer have an IP address on the network and will need to obtain a new lease for an IP through the DHCP server. 
 
