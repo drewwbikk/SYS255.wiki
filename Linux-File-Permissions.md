@@ -42,7 +42,7 @@ For example:
 
 The command to change file permissions is `chmod`.
 
-To use `chmod` to set permissions, we need to tell it:
+### To use `chmod` to set permissions, we need to tell it:
 
 Who: Who we are setting permissions for.
 
@@ -53,7 +53,7 @@ Which: Which of the permissions are we setting?
 We use indicators to represent these values, and form short "permissions statements" such as `u+x`, where `u` means "user" (who), `+` means add (what), and `x` means the execute permission (which).
 
 
-The "who" values we can use are:
+### The "who" values we can use are:
 
 `u`: User, meaning the owner of the file.
 
@@ -66,7 +66,7 @@ The "who" values we can use are:
 If none of these are used, chmod behaves as if “a” had been used.
 
 
-The "what" values we can use are:
+### The "what" values we can use are:
 
 `–`: Minus sign. Removes the permission.
 
@@ -74,8 +74,7 @@ The "what" values we can use are:
 
 `=`: Equals sign. Set a permission and remove others.
 
-
-The "which" values we can use are:
+### The "which" values we can use are:
 
 `r`: The read permission.
 `w`: The write permission.
