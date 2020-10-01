@@ -10,4 +10,6 @@
 [[Lab 4]]
 
 [[Securing SSH]]
+
+[[Linux File Permissions]]
 ***
