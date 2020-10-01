@@ -77,5 +77,7 @@ If none of these are used, chmod behaves as if “a” had been used.
 ### The "which" values we can use are:
 
 `r`: The read permission.
+
 `w`: The write permission.
+
 `x`: The execute permission.
