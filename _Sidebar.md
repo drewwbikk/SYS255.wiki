@@ -12,4 +12,6 @@
 [[Securing SSH]]
 
 [[Linux File Permissions]]
+
+[[Assessment Prep]]
 ***
