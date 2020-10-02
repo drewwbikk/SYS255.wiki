@@ -18,4 +18,4 @@ Finally, I will create an Organizational Unit (OU) in my domain through my AD se
 
 Another thing I am going to do is go through the labs and look at what config files we used, and look at what changes were made and make sure I understand why I needed to make those changes. I will also be looking over the commands in Linux I used and decoding them to make sure I understand the syntax, flags, arguments, and commands themselves. This will help me maintain a wholistic understanding of Linux and the two Linux computers in my environment. 
 
-I will also be making a list of useful commands, such as: firewall-cmd permanent, add-port, reload, permanent; systemctl status, restart, start; ping -c 1 <ip> to only ping once in Linux; whoami; hostname; pwd; and more.
+I will also be making a list of useful commands, such as: `firewall-cmd` `permanent`, `add-port`, `reload`, `permanent`; `systemctl` `status`, `restart`, `start`; `ping -c 1 <ip>` to only ping once in Linux; `whoami`; `hostname`; `pwd`; and more.
