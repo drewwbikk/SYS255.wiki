@@ -12,15 +12,15 @@ The goal of this part of the lab is to create a Group Policy to map the S:\ driv
 
 2. Ass the "Sales-Users" group to the Security Filter.
 
-3. Remove "Authenticated Users" from the Security Filter.
+3. Remove "Authenticated Users" from the **Security Filter**.
 
 4. Add "Domain Computers" to the Security Filter
 
-5. Under the Delegation tab, click Advanced. For "Domain Computers", uncheck Allow for Apply Group Policy, and select Deny.
+5. Under the **Delegation** tab, click Advanced. For "Domain Computers", uncheck Allow for Apply Group Policy, and select Deny.
 
 6. Right-click and Edit the GPO.
 
-7. Find "Drive Maps" under User Configuration -> Preferences -> Drive Maps.
+7. Find **Drive Maps** under User Configuration -> Preferences -> Drive Maps.
 
 8. Right-click Drive Maps and select New -> Mapped Drive.
 
