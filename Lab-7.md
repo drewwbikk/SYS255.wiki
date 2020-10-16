@@ -22,7 +22,7 @@ The goal of this part of the lab is to create a Group Policy to map the S:\ driv
 
 8. Right-click Drive Maps and select New -> Mapped Drive.
 
-9. In the General Tab Settings, set Location to _\\fs01-yourname\\sales_. Select a drive letter, choose "Update" for Action, and set Label as _Sales_.
+9. In the General Tab Settings, set Location to_ \\fs01-yourname\\sales_. Select a drive letter, choose "Update" for Action, and set Label as _Sales_.
 
 10. In the Common Tab Settings, select "Run in logged-on user's security context", select "Item-level targeting", and click the Targeting Button.
 
