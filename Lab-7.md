@@ -32,7 +32,9 @@ The goal of this part of the lab is to create a Group Policy to map the S:\ driv
 
 12. Click OK, and then click OK again to close the new drive properties. 
 
-13. **Reboot Computers to Process GPO**, or run the `gpupdate /force` command in Powershell. 
+13. Right-click on the policy, and check Enforced.
+
+14. **Reboot Computers to Process GPO**, or run the `gpupdate /force` command in Powershell. 
 
 ***
 
