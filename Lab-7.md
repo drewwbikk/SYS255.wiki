@@ -26,4 +26,12 @@ The goal of this part of the lab is to create a Group Policy to map the S:\ driv
 
 10. In the Common Tab Settings, select "Run in logged-on user's security context", select "Item-level targeting", and click the Targeting Button.
 
-11. 
+11. Select New Item -> Organizational Unit -> Select the SYS255 OU.
+
+12. Click OK, and then click OK again to close the new drive properties. 
+
+13. **Reboot Computers to Process GPO**, or run the `gpupdate /force` command in Powershell. 
+
+***
+
+Now, when you log in with an account that is part of the Sales-Users group, the mapped drive Sales (S:) will appear. 
