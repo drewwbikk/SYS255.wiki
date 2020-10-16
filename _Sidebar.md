@@ -14,4 +14,6 @@
 [[Linux File Permissions]]
 
 [[Assessment Prep]]
+
+[[Lab 7]]
 ***
