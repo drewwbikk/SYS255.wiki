@@ -24,4 +24,4 @@ The next thing to do is to install PHP. PHP is a scripting language that allows 
 
 `sudo yum install php` Make sure to restart apache after installing PHP.
 
-Now, it's time to start creating webpages. 
+Now, it's time to start creating webpages. To do this, browse to the directory where webpages are stored: `/var/www/html`. In here, create a new file called `index.php`. This will be the default file that will be loaded when visiting the web server. 
