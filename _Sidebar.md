@@ -18,4 +18,6 @@
 [[Lab 7]]
 
 [[DHCP on Windows Server]]
+
+[[Linux Domain Join]]
 ***
