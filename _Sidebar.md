@@ -16,4 +16,6 @@
 [[Assessment Prep]]
 
 [[Lab 7]]
+
+[[DHCP on Windows Server]]
 ***
