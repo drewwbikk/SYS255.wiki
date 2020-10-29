@@ -1,4 +1,6 @@
-# Joining a Linux Server to a Windows Active Directory Domain
+Each Linux system has their own local credentials (/etc/passwd and /etc/shadow), while Windows has both local accounts and centralized accounts in the form of active directory. The ability to easily join a Linux system to a Windows Active Directory Domain is a huge win for centralized account management and security.
+
+## Joining a Linux Server to a Windows Active Directory Domain
 
 Use the following command to install the packages needed: 
 
