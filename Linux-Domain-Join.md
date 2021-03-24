@@ -8,7 +8,9 @@ Use the following command to install the packages needed:
 
 Use the following command to join the linux server to the domain:
 
-`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+`realm join --user=your-domain-admin-username@YOURDOMAIN.LOCAL yourdomain.local`
+
+Be sure to make the domain capital letters in order to help realm discover the domain correctly.
 
 Use the following command to check if the domain join was a success. If it is, you will see your domain's details in the output:
 
